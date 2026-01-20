@@ -5,7 +5,7 @@ export const MyContext = createContext([]);
 
 const MyContextProvider = ({ children }) => {
 
-  const backendUrl = "http://localhost:4000/api";
+  const backendUrl = "https://project-backend-34ol.onrender.com/api";
 
   const [token, setToken] = useState(localStorage.getItem("token") || "");
   const navigate = useNavigate();
